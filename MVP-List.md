@@ -1,5 +1,5 @@
 # MVP List
-flack is a slack-like web app intended to improve communication between coworkers and teams.
+**flack** is a slack-like web app intended to improve communication between coworkers and teams.
 
 ### 1. Hosting on Heroku (10/01/2019, 1 day)
 ### 2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
