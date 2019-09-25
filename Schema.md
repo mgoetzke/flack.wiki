@@ -24,4 +24,20 @@
 | updated_at  | datetime  | not null                       |
 
 ### Channels
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| admin_id     | integer   | not null, foreign key          |
+| workspace_id | integer   | not null, foreign key, indexed |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
 
+### Workspaces
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| admin_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
