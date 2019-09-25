@@ -21,7 +21,7 @@
     Users within the same workspace can message one another
 
 
-### 4. Channels (10/06/2019, 1.5 days)
+### 5. Channels (10/06/2019, 1.5 days)
 
     Logged in users can join a channel
     Logged in users can create a channel
@@ -29,12 +29,12 @@
     Channel members can send and receive live chat messages to the channel
     Channel can have privacy-enabled requiring admin approval and membership status to view
 
-### 5. Direct Messages (10/08/2019, 1.5 days)
+### 6. Direct Messages (10/08/2019, 1.5 days)
 
     Logged in users can send direct chat messages
     Direct message chats are not visible to users not participating in the direct message
 
-### 6. Team Direct Messages (10/10/2019, 0.5 days)
+### 6.5. Team Direct Messages (10/10/2019, 0.5 days)
 
     Logged in users can send direct chat messages
     Direct message chats are not visible to users not participating in the direct message
