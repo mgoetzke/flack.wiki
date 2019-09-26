@@ -1,2 +1,65 @@
 # Sample State
 **flack** is a slack-like web app intended to improve communication between coworkers and teams.
+
+```
+{
+    entities: {
+        users: {
+            11: {
+                    id: 11,
+                    username: "thisisjld",
+                    email: "jldavid@live.fr"
+            },
+            5: {
+                    id: 5,
+                    username: "jaco-badboy",
+                    email: "marat@hotmail.com"
+            },
+        }
+        messages: {
+
+        },
+        channels: {
+            3: {
+                id: 3
+                name: "Art of Revolution",
+                admin_id: 11,
+                workspace_id: 2
+                users: [11, 3]
+            },
+            12: {
+                id: 12
+                name: "Decimalisation Planning",
+                admin_id: 82,
+                workspace_id: 2
+                users: [82, 5, 2, 10]
+            },
+
+        },
+        workspaces: {
+            2: {
+                id: 2
+                name: "Jacobin Club",
+                admin_id: 1789,
+                channels: [4, 6, 34]
+                users: [11, 5, 3, 7]
+            },
+            5: {
+                id: 5
+                name: "Estates General",
+                admin_id: 5,
+                channels: [1, 2]
+                users: [8, 2, 67]
+            },
+        },
+        ui: {},
+        errors: {
+            login: ["Incorrect username/password combination"],
+            message: ["Message body cannot be blank"],
+            channel: ["Channel name cannot be blank"],
+            workspace: ["Workspace name cannot be blank"],
+        },
+        session: {}
+    }
+}
+```
