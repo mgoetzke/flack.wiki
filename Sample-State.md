@@ -17,6 +17,18 @@
             },
         }
         messages: {
+            72: {
+                id: 72,
+                body: "This is the future liberals want",
+                author_id: 16,
+                channel_id: 10
+            },
+            15: {
+                id: 15,
+                body: "More like, Roco-NO, amirite?",
+                author_id: 8,
+                channel_id: 3
+            },
 
         },
         channels: {
@@ -27,12 +39,12 @@
                 workspace_id: 2
                 users: [11, 3]
             },
-            12: {
-                id: 12
+            10: {
+                id: 10
                 name: "Decimalisation Planning",
                 admin_id: 82,
                 workspace_id: 2
-                users: [82, 5, 2, 10]
+                users: [16, 5, 2, 8]
             },
 
         },
