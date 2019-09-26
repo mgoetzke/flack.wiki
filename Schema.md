@@ -45,3 +45,31 @@
 
 ## Joins Tables
 ### Channel memberships
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, foreign key     |
+| channel_id      | integer   | not null, foreign key     |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+Indexed on [user_id, channel_id]
+
+### Workspace memberships
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, foreign key     |
+| workspace_id    | integer   | not null, foreign key     |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+Indexed on [user_id, workspace_id]
+
+### Workspace channels
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| channel_id      | integer   | not null, foreign key     |
+| workspace_id    | integer   | not null, foreign key     |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+Indexed on [channel_id, workspace_id]
