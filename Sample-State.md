@@ -25,7 +25,7 @@
             },
             15: {
                 id: 15,
-                body: "More like, Roco-NO, amirite?",
+                body: "More like, roco-NO, amirite?",
                 author_id: 8,
                 channel_id: 3
             },
