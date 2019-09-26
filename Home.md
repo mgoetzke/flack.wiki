@@ -5,3 +5,5 @@ Welcome to the **flack** wiki!
 [MVP List](https://github.com/mgoetzke/flack/wiki/MVP-List)
 
 [Schema](https://github.com/mgoetzke/flack/wiki/Schema)
+
+[Sample State](https://github.com/mgoetzke/flack/wiki/Sample-State)
