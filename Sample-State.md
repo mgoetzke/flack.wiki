@@ -36,15 +36,17 @@
                 id: 3
                 name: "Art of Revolution",
                 admin_id: 11,
-                workspace_id: 2
-                users: [11, 3]
+                workspace_id: 2,
+                users: [11, 3],
+                direct_message?: false
             },
             10: {
                 id: 10
                 name: "Decimalisation Planning",
                 admin_id: 82,
-                workspace_id: 2
-                users: [16, 5, 2, 8]
+                workspace_id: 2,
+                users: [16, 5, 2, 8],
+                direct_message?: false
             },
 
         },
