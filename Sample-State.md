@@ -9,13 +9,11 @@
                     id: 11,
                     username: "thisisjld",
                     email: "jldavid@live.fr",
-                    messages: [15, 62, 32, 2]
             },
             5: {
                     id: 5,
                     username: "jaco-badboy",
                     email: "marat@hotmail.com",
-                    messages: [72, 1, 23, 3]
             },
         }
         messages: {
