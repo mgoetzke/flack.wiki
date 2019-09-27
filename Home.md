@@ -7,3 +7,7 @@ Welcome to the **flack** wiki!
 [Schema](https://github.com/mgoetzke/flack/wiki/Schema)
 
 [Sample State](https://github.com/mgoetzke/flack/wiki/Sample-State)
+
+[Backend Routes](https://github.com/mgoetzke/flack/wiki/Backend-Routes)
+
+[Frontend Routes](https://github.com/mgoetzke/flack/wiki/Frontend-Routes)
