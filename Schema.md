@@ -19,6 +19,7 @@
 |----------------|-----------|--------------------------------|
 | id             | integer   | not null, primary key          |
 | name           | string    | not null                       |
+| private?       | boolean   | not null                       |
 | admin_id       | integer   | not null, foreign key          |
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
@@ -63,4 +64,4 @@ Indexed on [user_id, channel_id]
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Indexed on [user_id, channel_id]
+Indexed on [user_id, dm_id]
