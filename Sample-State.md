@@ -9,11 +9,15 @@
                     id: 11,
                     username: "thisisjld",
                     email: "jldavid@live.fr",
+                    channel_ids: [4,2,1],
+                    dm_ids: [24,5,8],
             },
             5: {
                     id: 5,
                     username: "jaco-badboy",
                     email: "marat@hotmail.com",
+                    channel_ids: [2,7],
+                    dm_ids: [4,51,7],
             },
         }
         messages: {
