@@ -75,9 +75,10 @@
             login: ["Incorrect username/password combination"],
             message: ["Message body cannot be blank"],
             channel: ["Channel name cannot be blank"],
-            workspace: ["Workspace name cannot be blank"],
         },
-        session: {}
+        session: {
+            current_user: 324142
+        }
     }
 }
 ```
