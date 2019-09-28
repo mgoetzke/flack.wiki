@@ -10,19 +10,18 @@ The following routes will render main components:
 * /
   * Splash
 * /signin
-  * Workspace-SessionForm
-* /signin/workspace
   * SessionForm
 * /signup
   * SessionForm
-* /workspaces/:id
-  * Workspace landing page?
-* /workspaces/:id/channels/:id
-  * Channel landing page?
+* /channels/:id
+  * Channel landing page
   * Message Form
-* /workspaces/:id/channels/:id/messages/:id
-  * Message landing page?
-
+* /dm/:id
+  * Direct Message landing page
+  * Message Form
+* /user/:id
+  * User profile information
+  * Message Form
 
 
 
