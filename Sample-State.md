@@ -33,6 +33,12 @@
                 author_id: 8,
                 channel_id: 3
             },
+            23: {
+                id: 23,
+                body: "Let's keep this between the four of us for now",
+                author_id: 5,
+                dm_id: 7
+            },
 
         },
         channels: {
@@ -40,36 +46,32 @@
                 id: 3
                 name: "Art of Revolution",
                 admin_id: 11,
-                workspace_id: 2,
-                users: [11, 3],
-                direct_message?: false
+                member_ids: [11, 3],
+                message_ids: [3, 4, 45, 13, 92]
             },
             10: {
                 id: 10
                 name: "Decimalisation Planning",
                 admin_id: 82,
-                workspace_id: 2,
-                users: [16, 5, 2, 8],
-                direct_message?: false
+                member_ids: [16, 5, 2, 8],
+                message_ids: [12, 14, 35]
             },
 
         },
-        workspaces: {
-            2: {
-                id: 2
-                name: "Jacobin Club",
-                admin_id: 1789,
-                channels: [4, 6, 34]
-                users: [11, 5, 3, 7]
+       direct_messages: {
+            3: {
+                id: 3,
+                member_ids: [4, 1],
+                message_ids: [41, 52, 56,92]
             },
-            5: {
-                id: 5
-                name: "Estates General",
-                admin_id: 5,
-                channels: [1, 2]
-                users: [8, 2, 67]
+            10: {
+                id: 10,
+                member_ids: [7, 2, 8],
+                message_ids: [78, 79, 103]
             },
+
         },
+
         ui: {},
         errors: {
             login: ["Incorrect username/password combination"],
