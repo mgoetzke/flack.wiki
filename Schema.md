@@ -19,7 +19,7 @@
 |----------------|-----------|--------------------------------|
 | id             | integer   | not null, primary key          |
 | name           | string    | not null                       |
-| topic          | string    | not null                       |
+| topic          | string    |                                |
 | private?       | boolean   | not null                       |
 | admin_id       | integer   | not null, foreign key          |
 | created_at     | datetime  | not null                       |
