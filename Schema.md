@@ -54,7 +54,6 @@
 | user_id         | integer   | not null, foreign key          |
 | memberable_id   | integer   | not null, foreign key, indexed |
 | memberable_type | string    | not null,                      |
-| channel_id      | integer   | not null, foreign key          |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
