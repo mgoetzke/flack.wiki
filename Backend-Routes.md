@@ -20,6 +20,7 @@
 ### ``` channels ```
 * ``` POST /api/channels ``` - #create channel
 * ``` GET /api/channels/:id ``` - #show channel
+* ``` PATCH /api/channels/:id ``` - #update channel
 * ``` DELETE /api/channels ``` - #destroy channel
 ### ``` direct messages ```
 * ``` POST /api/channels ``` - #create direct message
