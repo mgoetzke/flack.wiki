@@ -30,7 +30,7 @@
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
 | body            | text      | not null                       |
-| author_id       | integer   | not null, indexed, foreign key |
+| user_id       | integer   | not null, indexed, foreign key |
 | messageable_id  | integer   | not null, foreign key, indexed |
 | messageable_type| string    | not null,                      |
 | created_at      | datetime  | not null                       |
