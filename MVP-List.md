@@ -14,8 +14,6 @@
     Chat messages will be sent/received live (real-time)
     Logged in users can view chat messages
     Logged in users can edit existing chat messages
-    Logged in users can delete existing chat messages
-
 
 ### 4. Channels (10/06/2019, 2 days)
 
