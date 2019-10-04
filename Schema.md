@@ -29,7 +29,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| body            | string    | not null                       |
+| body            | text      | not null                       |
 | author_id       | integer   | not null, indexed, foreign key |
 | messageable_id  | integer   | not null, foreign key, indexed |
 | messageable_type| string    | not null,                      |
