@@ -21,7 +21,6 @@ The following routes will render main components:
   * Message Form
 * /user/:id
   * User profile information
-  * Message Form
 
 
 
